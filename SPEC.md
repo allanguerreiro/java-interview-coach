@@ -39,6 +39,8 @@ Arquivos Markdown em `content/questions/`, um por tema, com 12 perguntas cada (7
 ## Avaliação
 - Cada resposta avaliada recebe de 1 a 4. A nota do tema é a média das 3 últimas.
 - Contam o diagnóstico e as simulações, pela primeira resposta a cada pergunta.
+- Uma pergunta do banco cuja resposta esperada o aluno já viu não gera nota. O estudo pratica com exercícios criados na hora, para preservar o banco.
+- Quando um tema fica sem perguntas inéditas, a IA cria uma variação com um cenário novo sobre os mesmos pontos, e ela gera nota.
 - Com menos de 3 respostas, a nota é provisória.
 - **Pronto geral:** todos os temas com 3 ou mais, nenhum provisório.
 - **Pronto para a vaga:** o mesmo, só nos temas que a vaga pede.
@@ -62,3 +64,4 @@ Ambiente: VS Code com GitHub Copilot Free.
 - Revisão técnica das 72 perguntas por uma pessoa.
 - Assistir aos vídeos para avaliar o conteúdo.
 - Consistência da nota entre modelos diferentes.
+- Conferir se as variações criadas por modelos gratuitos têm dificuldade comparável à do banco.

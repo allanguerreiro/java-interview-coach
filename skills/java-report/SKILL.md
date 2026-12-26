@@ -8,6 +8,6 @@ Read `../../content/coach.md` first.
 1. Read the state files in `study-data/`.
 2. Per topic: grade, how many graded answers it rests on, provisional or not.
 3. State readiness, general and for the job, naming the topics that block it.
-4. Report days studied per week over planned days, minutes and card accuracy.
+4. Report days studied per week over planned days (two sessions on one date are one day), minutes and card accuracy.
 5. Use recorded data only; where there is too little, say "not enough data".
 6. Name up to 3 weak points, each with one action, and save `study-data/report.md`.

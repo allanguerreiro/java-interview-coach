@@ -63,3 +63,11 @@ _Avoid_: aprovado
 **Vaga** (job posting):
 A descrição de um emprego, colada pelo aluno, que define o que priorizar.
 _Avoid_: oportunidade
+
+**Pergunta inédita** (fresh question):
+Uma pergunta, do banco ou variação, cuja resposta esperada o aluno ainda não viu. Só ela gera nota.
+_Avoid_: pergunta nova
+
+**Variação** (variation):
+Um cenário novo que exige os mesmos pontos de uma pergunta do banco já revelada.
+_Avoid_: pergunta repetida
