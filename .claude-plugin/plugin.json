@@ -1,0 +1,9 @@
+{
+  "name": "java-interview-coach",
+  "version": "0.1.0",
+  "description": "Senior Java interview practice in 30 or 60-minute sessions.",
+  "author": {
+    "name": "Allan Guerreiro Carneiro"
+  },
+  "license": "MIT"
+}
