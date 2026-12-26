@@ -44,6 +44,7 @@ When a topic has no fresh bank question, write a **variation**: a new scenario t
 | `grades.md` | table: date, question id, topic, grade, source (diagnostic/mock) | mock |
 | `log.md` | table: date, session, type, minutes, question ids asked, question ids revealed | study, mock |
 | `cards.md` | table: front, back, box (1-5), due (YYYY-MM-DD) | study, mock, cards |
+| `reviews.md` | table: date, correct, total (one row per card review) | cards, study |
 | `stories.md` | real situations in STAR form | study, mock |
 | `report.md` | latest report | report |
 
